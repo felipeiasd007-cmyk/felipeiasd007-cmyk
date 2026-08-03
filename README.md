@@ -46,3 +46,4 @@ Em breve você encontrará aqui laboratórios práticos de:
 ## 📫 Contato
 
 - 💼 LinkedIn: https://www.linkedin.com/in/felipe-ferreira-216590185/
+-📍 Minas Gerais - Brasil
