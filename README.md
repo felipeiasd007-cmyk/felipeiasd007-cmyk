@@ -1,16 +1,48 @@
-## Hi there 👋
+# Olá! 👋 Eu sou Felipe Ferreira
 
-<!--
-**felipeiasd007-cmyk/felipeiasd007-cmyk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Analista de TI**
 
-Here are some ideas to get you started:
+Tenho experiência com suporte, infraestrutura e administração de ambientes Microsoft. Atualmente estou direcionando minha carreira para Cloud Computing, aprofundando meus conhecimentos em Linux, Azure, AWS e automação.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Atualmente estudando
+
+- 🐧 Linux
+- ☁️ Microsoft Azure
+- ☁️ Amazon Web Services (AWS)
+- 🐳 Docker
+- 🌐 Redes de Computadores
+- 📜 PowerShell
+- 🖥️ Windows Server
+
+---
+
+## 🛠️ Tecnologias
+
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+## 📚 Projetos
+
+Em breve você encontrará aqui laboratórios práticos de:
+
+- Linux
+- Azure
+- AWS
+- Redes
+- Windows Server
+- PowerShell
+- Monitoramento
+- Docker
+
+---
+
+## 📫 Contato
+
+- 💼 LinkedIn: https://www.linkedin.com/in/felipe-ferreira-216590185/
